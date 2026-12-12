@@ -1,33 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="AgentThreadsLayoutConfigurable"><![CDATA[{
-  "layoutMode": "SESSIONS_TOOLWINDOW"
-}]]></component>
-  <component name="AirCodeReview"><![CDATA[{
-  "review": {
-    "session": {
-      "workspaceId": {
-        "value": "D:/TFTL"
+  <component name="AgentThreadsLayoutConfigurable">{
+  &quot;layoutMode&quot;: &quot;SESSIONS_TOOLWINDOW&quot;
+}</component>
+  <component name="AirCodeReview">{
+  &quot;review&quot;: {
+    &quot;session&quot;: {
+      &quot;workspaceId&quot;: {
+        &quot;value&quot;: &quot;D:/TFTL&quot;
       },
-      "localSessionIdentity": {
-        "projectDirectory": "D:/TFTL",
-        "localSessionId": "local:f1383052-1d31-44e0-be2d-39657794752c"
+      &quot;localSessionIdentity&quot;: {
+        &quot;projectDirectory&quot;: &quot;D:/TFTL&quot;,
+        &quot;localSessionId&quot;: &quot;local:f1383052-1d31-44e0-be2d-39657794752c&quot;
       }
     },
-    "viewedFilePaths": [
-      "D:/TFTL/.idea/modules.xml"
+    &quot;viewedFilePaths&quot;: [
+      &quot;D:/TFTL/.idea/modules.xml&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
     <list default="true" id="415f34db-adf4-47c5-925c-913377c617ea" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Trash_CNN.pth" beforeDir="false" afterPath="$PROJECT_DIR$/Trash_CNN.pth" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tester.py" beforeDir="false" afterPath="$PROJECT_DIR$/tester.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/uv.lock" beforeDir="false" afterPath="$PROJECT_DIR$/uv.lock" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -44,79 +43,79 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "taras6034"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;taras6034&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/taras6034/TFTL.git",
-    "accountId": "ba05f7fb-ea9e-4523-a9ca-ca569ab58ff8"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/taras6034/TFTL.git&quot;,
+    &quot;accountId&quot;: &quot;ba05f7fb-ea9e-4523-a9ca-ca569ab58ff8&quot;
   }
-}]]></component>
+}</component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000021430488441" />
-      <entry key="MS500" value="1.131339333459886" />
-      <entry key="S2" value="2.4786408969471916" />
-      <entry key="S5" value="5.259080678842329" />
-      <entry key="S10" value="8.072095500014445" />
-      <entry key="S30" value="11.547996865459224" />
-      <entry key="S60" value="13.550208471154003" />
-      <entry key="M2" value="18.491004050096258" />
-      <entry key="M5" value="44.54212157180833" />
-      <entry key="M10" value="100.40723931555317" />
-      <entry key="M15" value="152.196383634849" />
-      <entry key="M30" value="259.47743535749663" />
-      <entry key="H1" value="360.3099848325771" />
-      <entry key="H2" value="443.7049803770634" />
-      <entry key="H4" value="536.5503524417435" />
-      <entry key="D1" value="768.6841298215942" />
-      <entry key="W1" value="847.0759314539046" />
+      <entry key="MS100" value="1.0000000000049696" />
+      <entry key="MS500" value="1.0054932115633817" />
+      <entry key="S2" value="1.32391492053691" />
+      <entry key="S5" value="1.9673506790189381" />
+      <entry key="S10" value="3.0533949540222562" />
+      <entry key="S30" value="7.818306337477217" />
+      <entry key="S60" value="11.925978102486669" />
+      <entry key="M2" value="15.432411003621606" />
+      <entry key="M5" value="20.210806459786255" />
+      <entry key="M10" value="24.790629865550848" />
+      <entry key="M15" value="30.331739486194415" />
+      <entry key="M30" value="70.14569926525857" />
+      <entry key="H1" value="174.8442545867623" />
+      <entry key="H2" value="314.40189749913947" />
+      <entry key="H4" value="463.3411862836905" />
+      <entry key="D1" value="780.5844921082397" />
+      <entry key="W1" value="884.2632790050318" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.1241879432398693E-245" />
-      <entry key="S5" value="1.04793795270576E-98" />
-      <entry key="S10" value="1.023688406061998E-49" />
-      <entry key="S30" value="4.677953798520147E-17" />
-      <entry key="S60" value="6.839556855908235E-9" />
-      <entry key="M2" value="8.27016151037083E-5" />
-      <entry key="M5" value="0.023319171118668183" />
-      <entry key="M10" value="0.16324749989874413" />
-      <entry key="M15" value="0.35541613864295885" />
-      <entry key="M30" value="0.9945928047353614" />
-      <entry key="H1" value="2.0597784848769116" />
-      <entry key="H2" value="4.743094908463537" />
-      <entry key="H4" value="11.988348384731813" />
-      <entry key="D1" value="35.95269842168834" />
-      <entry key="W1" value="44.38940377456441" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="1.4648314718296555E-197" />
+      <entry key="S30" value="2.446785439457335E-66" />
+      <entry key="S60" value="1.5642203935051247E-33" />
+      <entry key="M2" value="3.955022703666481E-17" />
+      <entry key="M5" value="2.75148471935462E-7" />
+      <entry key="M10" value="5.607554934235592E-4" />
+      <entry key="M15" value="0.008091365316612845" />
+      <entry key="M30" value="0.15006784488526817" />
+      <entry key="H1" value="0.8000952347047536" />
+      <entry key="H2" value="2.95612230293542" />
+      <entry key="H4" value="9.464325031253717" />
+      <entry key="D1" value="34.56367188879666" />
+      <entry key="W1" value="44.14025064102649" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.952658555540171" />
-      <entry key="MS500" value="1.120576013704208" />
-      <entry key="S2" value="2.472868392217415" />
-      <entry key="S5" value="5.254036049533773" />
-      <entry key="S10" value="8.068146784301332" />
-      <entry key="S30" value="11.546085574958418" />
-      <entry key="S60" value="13.54907997342426" />
-      <entry key="M2" value="18.490310854791435" />
-      <entry key="M5" value="44.564495070016214" />
-      <entry key="M10" value="100.56878723014512" />
-      <entry key="M15" value="152.54949577156304" />
-      <entry key="M30" value="260.4688757461438" />
-      <entry key="H1" value="362.3665910183213" />
-      <entry key="H2" value="448.4445288056053" />
-      <entry key="H4" value="548.534118725647" />
-      <entry key="D1" value="804.6344410724677" />
-      <entry key="W1" value="891.4649110304837" />
+      <entry key="MS100" value="0.002649617831432936" />
+      <entry key="MS500" value="0.31058790926519847" />
+      <entry key="S2" value="1.0385451620492046" />
+      <entry key="S5" value="1.7680122124132356" />
+      <entry key="S10" value="2.8643225575197038" />
+      <entry key="S30" value="7.607658665614563" />
+      <entry key="S60" value="11.755014671250215" />
+      <entry key="M2" value="15.320164171284464" />
+      <entry key="M5" value="20.15739879769858" />
+      <entry key="M10" value="24.76282529307686" />
+      <entry key="M15" value="30.32047969308327" />
+      <entry key="M30" value="70.28543436034751" />
+      <entry key="H1" value="175.63813218804623" />
+      <entry key="H2" value="317.35330128013396" />
+      <entry key="H4" value="472.8006357177692" />
+      <entry key="D1" value="815.145658754035" />
+      <entry key="W1" value="928.4030777711268" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -131,33 +130,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.activate_this.executor": "Run",
-    "Python.cuda.executor": "Run",
-    "Python.main.executor": "Run",
-    "Python.runny.executor": "Run",
-    "Python.tester.executor": "Run",
-    "Python.wsdaw.executor": "Run",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "D:/TFTL",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "ml.llm.AcpAgentsConfigurable"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.activate_this.executor&quot;: &quot;Run&quot;,
+    &quot;Python.cuda.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.runny.executor&quot;: &quot;Run&quot;,
+    &quot;Python.tester.executor&quot;: &quot;Run&quot;,
+    &quot;Python.wsdaw.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/TFTL&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;ml.llm.AcpAgentsConfigurable&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="runny" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="tftl" />

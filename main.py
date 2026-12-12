@@ -19,9 +19,13 @@ class TrashClassifierCNN(nn.Module):
         self.bn3 = nn.BatchNorm2d(64)
         self.conv4 = nn.Conv2d(64, 128, 3)
         self.bn4 = nn.BatchNorm2d(128)
+        self.conv5 = nn.Conv2d(128, 256, 3)
+        self.bn5 = nn.BatchNorm2d(256)
+        self.conv6 = nn.Conv2d(256, 512, 3)
+        self.bn6 = nn.BatchNorm2d(512)
         self.relu = nn.ReLU()
         self.max_pool = nn.MaxPool2d(2)
-        self.fc = nn.Linear(18432, 4)
+        self.fc = nn.Linear(512, 4)
     def forward(self, x):
         x = self.conv1(x)
         x = self.bn1(x)
@@ -37,6 +41,14 @@ class TrashClassifierCNN(nn.Module):
         x = self.max_pool(x)
         x = self.conv4(x)
         x = self.bn4(x)
+        x = self.relu(x)
+        x = self.max_pool(x)
+        x = self.conv5(x)
+        x = self.bn5(x)
+        x = self.relu(x)
+        x = self.max_pool(x)
+        x = self.conv6(x)
+        x = self.bn6(x)
         x = self.relu(x)
         x = self.max_pool(x)
         # print(x.shape)
@@ -101,8 +113,6 @@ if __name__ == "__main__":
     val_acc_metric = MulticlassAccuracy(num_classes=num_classes).to(device)
 
     best_val_acc = -1.0
-    patience = 10
-    no_improvement = 0
 
     for epochs in range(10000):
         model.train()
@@ -125,12 +135,6 @@ if __name__ == "__main__":
 
         if val_acc > best_val_acc:
             best_val_acc = val_acc
-            no_improvement = 0
             torch.save(model.state_dict(), "Trash_CNN.pth")
             print(f"  -> new best model saved (val accuracy: {best_val_acc:.2f}%)")
-        else:
-            no_improvement += 1
-            if no_improvement >= patience:
-                print(f"Early stopping: no improvement for {patience} epochs. Best val accuracy: {best_val_acc:.2f}%")
-                break
 
