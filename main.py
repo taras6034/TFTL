@@ -1,3 +1,4 @@
+import os
 import torch
 import torch.nn as nn
 import torchvision.datasets as datasets
@@ -104,6 +105,14 @@ if __name__ == "__main__":
     val_loader = DataLoader(val_dataset, batch_size=16, shuffle=False)
 
     model = TrashClassifierCNN()
+
+    if os.path.exists("Trash_CNN.pth"):
+        try:
+            model.load_state_dict(torch.load("Trash_CNN.pth", map_location=device))
+            print("Loaded Trash_CNN.pth")
+        except RuntimeError as e:
+            print(f"Couldn't load Trash_CNN.pth, starting from scratch: {e}")
+
     model = model.to(device)
     criteria = nn.CrossEntropyLoss()
     optimizer = torch.optim.Adam(model.parameters(), lr=0.001)

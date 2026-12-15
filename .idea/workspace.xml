@@ -26,7 +26,6 @@
     <list default="true" id="415f34db-adf4-47c5-925c-913377c617ea" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Trash_CNN.pth" beforeDir="false" afterPath="$PROJECT_DIR$/Trash_CNN.pth" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -61,61 +60,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000049696" />
-      <entry key="MS500" value="1.0054932115633817" />
-      <entry key="S2" value="1.32391492053691" />
-      <entry key="S5" value="1.9673506790189381" />
-      <entry key="S10" value="3.0533949540222562" />
-      <entry key="S30" value="7.818306337477217" />
-      <entry key="S60" value="11.925978102486669" />
-      <entry key="M2" value="15.432411003621606" />
-      <entry key="M5" value="20.210806459786255" />
-      <entry key="M10" value="24.790629865550848" />
-      <entry key="M15" value="30.331739486194415" />
-      <entry key="M30" value="70.14569926525857" />
-      <entry key="H1" value="174.8442545867623" />
-      <entry key="H2" value="314.40189749913947" />
-      <entry key="H4" value="463.3411862836905" />
-      <entry key="D1" value="780.5844921082397" />
-      <entry key="W1" value="884.2632790050318" />
+      <entry key="MS100" value="1.2625921670805145" />
+      <entry key="MS500" value="2.2899124308448604" />
+      <entry key="S2" value="5.264044299510967" />
+      <entry key="S5" value="7.326190045313456" />
+      <entry key="S10" value="9.02015747504834" />
+      <entry key="S30" value="14.215640156086252" />
+      <entry key="S60" value="18.515214875893246" />
+      <entry key="M2" value="22.180320316839193" />
+      <entry key="M5" value="27.084727164042565" />
+      <entry key="M10" value="31.715579581880334" />
+      <entry key="M15" value="37.27205703412" />
+      <entry key="M30" value="77.08124159035592" />
+      <entry key="H1" value="181.7665102487163" />
+      <entry key="H2" value="321.3326875678142" />
+      <entry key="H4" value="470.2903922104911" />
+      <entry key="D1" value="787.5702792716894" />
+      <entry key="W1" value="891.2609802801783" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
-      <entry key="S10" value="1.4648314718296555E-197" />
-      <entry key="S30" value="2.446785439457335E-66" />
-      <entry key="S60" value="1.5642203935051247E-33" />
-      <entry key="M2" value="3.955022703666481E-17" />
-      <entry key="M5" value="2.75148471935462E-7" />
-      <entry key="M10" value="5.607554934235592E-4" />
-      <entry key="M15" value="0.008091365316612845" />
-      <entry key="M30" value="0.15006784488526817" />
-      <entry key="H1" value="0.8000952347047536" />
-      <entry key="H2" value="2.95612230293542" />
-      <entry key="H4" value="9.464325031253717" />
-      <entry key="D1" value="34.56367188879666" />
-      <entry key="W1" value="44.14025064102649" />
+      <entry key="S10" value="1.2526077349271945E-197" />
+      <entry key="S30" value="2.3224071669350414E-66" />
+      <entry key="S60" value="1.523944607567819E-33" />
+      <entry key="M2" value="3.9037733938293884E-17" />
+      <entry key="M5" value="2.7371673619803663E-7" />
+      <entry key="M10" value="5.592946442805964E-4" />
+      <entry key="M15" value="0.00807730642353288" />
+      <entry key="M30" value="0.14993741541205774" />
+      <entry key="H1" value="0.7997474630524473" />
+      <entry key="H2" value="2.9554797748763963" />
+      <entry key="H4" value="9.46329641601995" />
+      <entry key="D1" value="34.56304577741832" />
+      <entry key="W1" value="44.14013641321686" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.002649617831432936" />
-      <entry key="MS500" value="0.31058790926519847" />
-      <entry key="S2" value="1.0385451620492046" />
-      <entry key="S5" value="1.7680122124132356" />
-      <entry key="S10" value="2.8643225575197038" />
-      <entry key="S30" value="7.607658665614563" />
-      <entry key="S60" value="11.755014671250215" />
-      <entry key="M2" value="15.320164171284464" />
-      <entry key="M5" value="20.15739879769858" />
-      <entry key="M10" value="24.76282529307686" />
-      <entry key="M15" value="30.32047969308327" />
-      <entry key="M30" value="70.28543436034751" />
-      <entry key="H1" value="175.63813218804623" />
-      <entry key="H2" value="317.35330128013396" />
-      <entry key="H4" value="472.8006357177692" />
-      <entry key="D1" value="815.145658754035" />
-      <entry key="W1" value="928.4030777711268" />
+      <entry key="MS100" value="1.2045288157433602" />
+      <entry key="MS500" value="2.225215935518928" />
+      <entry key="S2" value="5.099705554986828" />
+      <entry key="S5" value="7.161371956144803" />
+      <entry key="S10" value="8.847765942788659" />
+      <entry key="S30" value="14.01183661047541" />
+      <entry key="S60" value="18.346682850463363" />
+      <entry key="M2" value="22.06853285799287" />
+      <entry key="M5" value="27.03119697891239" />
+      <entry key="M10" value="31.687646830946452" />
+      <entry key="M15" value="37.260682974174465" />
+      <entry key="M30" value="77.22078827671426" />
+      <entry key="H1" value="182.56000928990971" />
+      <entry key="H2" value="324.28343309806286" />
+      <entry key="H4" value="479.74880518439824" />
+      <entry key="D1" value="822.1308184555858" />
+      <entry key="W1" value="935.4006646202162" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -142,6 +141,7 @@
     &quot;Python.wsdaw.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
     &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
@@ -157,7 +157,31 @@
     &quot;settings.editor.selected.configurable&quot;: &quot;ml.llm.AcpAgentsConfigurable&quot;
   }
 }</component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Python.tester">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="tftl" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <configuration name="runny" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="tftl" />
       <option name="ENV_FILES" value="" />
@@ -183,8 +207,34 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="tester" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="tftl" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/tester.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.tester" />
+        <item itemvalue="Python.main" />
         <item itemvalue="Python.runny" />
       </list>
     </recent_temporary>
@@ -220,6 +270,17 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/TFTL$tester.coverage" NAME="tester Coverage Results" MODIFIED="1796540771960" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
