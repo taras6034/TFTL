@@ -8,7 +8,6 @@ def process_upload(image_path):
     return predict_image(image_path, model)
 
 
-# Создаем веб-интерфейс
 demo = gr.Interface(
     fn=process_upload,
     inputs=gr.Image(type="filepath", label="Загрузите фото"),
