@@ -1,15 +1,15 @@
 import torch
 import torchvision.transforms as transforms
+from torch.nn.functional import softmax
 from PIL import Image
 from main import TrashClassifierCNN
 
 def load_model():
-
     model_loc = TrashClassifierCNN()
     model_loc.load_state_dict(torch.load("Trash_CNN.pth", map_location=torch.device("cuda" if torch.cuda.is_available() else "cpu")))
     model_loc.eval()
     return model_loc
-classes = [ 'glass', 'metal', 'paper', 'plastic']
+classes = [ 'стекло', 'металл', 'бумага', 'пластик']
 img_transforms = transforms.Compose([
     transforms.Resize((224, 224)),
     transforms.ToTensor()
