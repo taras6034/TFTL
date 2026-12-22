@@ -4,7 +4,6 @@ import gradio as gr
 def process_upload(image_path):
     if image_path is None:
         return "Загрузите картинку"
-    # Прогоняем фото через твою функцию
     return predict_image(image_path, model)
 
 
