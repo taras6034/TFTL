@@ -98,11 +98,15 @@ if __name__ == "__main__":
 
     val_size = max(1, int(len(full_train) * 0.2))
     train_size = len(full_train) - val_size
-    generator = torch.Generator().manual_seed(42)
-    train_dataset, _ = random_split(full_train, [train_size, val_size], generator=generator)
-    _, val_dataset = random_split(full_val, [train_size, val_size], generator=generator)
+
+    train_dataset, _ = random_split(full_train, [train_size, val_size], generator=torch.Generator().manual_seed(42))
+    _, val_dataset = random_split(full_val, [train_size, val_size], generator=torch.Generator().manual_seed(42))
     my_loader = DataLoader(train_dataset, batch_size=16, shuffle=True)
     val_loader = DataLoader(val_dataset, batch_size=16, shuffle=False)
+
+    #простая проверка на пересечение
+    #overlap = set(train_dataset.indices) & set(val_dataset.indices)
+    #print(f"Общих картинок в train и val: {len(overlap)}")
 
     model = TrashClassifierCNN()
 
